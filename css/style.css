@@ -1,0 +1,191 @@
+:root {
+  --lm-primary: #2563eb;
+  --lm-primary-dark: #1d4ed8;
+  --lm-sidebar-bg: #0f172a;
+  --lm-sidebar-hover: rgba(255, 255, 255, 0.08);
+  --lm-sidebar-active: #2563eb;
+  --lm-body-bg: #f1f5f9;
+  --lm-sidebar-width: 265px;
+}
+
+body {
+  background-color: var(--lm-body-bg);
+  color: #1e293b;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Halaman Login */
+.login-wrapper {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 1rem;
+}
+
+.brand-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+.brand-badge-sm {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+/* Layout Utama */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  width: var(--lm-sidebar-width);
+  flex-shrink: 0;
+  background-color: var(--lm-sidebar-bg);
+  color: #e2e8f0;
+}
+
+@media (min-width: 992px) {
+  #desktop-sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+}
+
+.nav-group-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  padding: 0.75rem 0.75rem 0.35rem;
+}
+
+.sidebar-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  margin-bottom: 0.15rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  text-align: left;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-nav-link:hover {
+  background-color: var(--lm-sidebar-hover);
+  color: #ffffff;
+}
+
+.sidebar-nav-link.active {
+  background-color: var(--lm-sidebar-active);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.sidebar-nav-link i {
+  font-size: 1.05rem;
+  width: 1.25rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.app-topbar {
+  min-height: 64px;
+  z-index: 1020;
+}
+
+.app-main {
+  min-height: 100vh;
+}
+
+/* Kartu & Komponen */
+.card {
+  border-radius: 0.75rem;
+}
+
+.placeholder-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.min-w-0 {
+  min-width: 0;
+}
+
+/* Aturan Cetak */
+.print-document {
+  font-size: 0.92rem;
+  color: #111827;
+}
+
+.print-doc-header {
+  border-bottom: 2px solid #1e293b;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body.printing-document #login-view,
+  body.printing-document #app-shell,
+  body.printing-document .modal-backdrop {
+    display: none !important;
+  }
+
+  body.printing-document #print-area {
+    display: block !important;
+    padding: 0;
+  }
+
+  .app-shell {
+    display: block !important;
+  }
+
+  #main-content {
+    padding: 0 !important;
+  }
+
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #dee2e6 !important;
+  }
+}

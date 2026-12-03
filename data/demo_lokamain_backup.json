@@ -1,0 +1,421 @@
+{
+  "suppliers": [
+    {
+      "id": "sup_seed_01",
+      "code": "SUP-001",
+      "name": "CV Edukasi Nusantara",
+      "phone": "021-88901234",
+      "address": "Jl. Raya Kalimalang No. 45, Jakarta Timur",
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "id": "sup_seed_02",
+      "code": "SUP-002",
+      "name": "PT Mainan Cerdas Mandiri",
+      "phone": "022-73124567",
+      "address": "Jl. Soekarno Hatta No. 112, Bandung",
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:05:00.000Z"
+    },
+    {
+      "id": "sup_seed_03",
+      "code": "SUP-003",
+      "name": "UD Kayu Kreatif Nusantara",
+      "phone": "0274-556789",
+      "address": "Jl. Bantul KM 6, Yogyakarta",
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:10:00.000Z"
+    },
+    {
+      "id": "sup_seed_04",
+      "code": "SUP-004",
+      "name": "Toko Grosir Bintang Ceria",
+      "phone": "031-5943210",
+      "address": "Jl. Raya Rungkut No. 88, Surabaya",
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:15:00.000Z"
+    }
+  ],
+  "toys": [
+    {
+      "id": "toy_seed_01",
+      "code": "MNN-001",
+      "name": "Puzzle Edukatif",
+      "category": "Puzzle & Logika",
+      "unit": "pcs",
+      "buyPrice": 25000,
+      "stock": 7,
+      "minStock": 10,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:20:00.000Z"
+    },
+    {
+      "id": "toy_seed_02",
+      "code": "MNN-002",
+      "name": "Kartu Huruf",
+      "category": "Literasi & Bahasa",
+      "unit": "pcs",
+      "buyPrice": 15000,
+      "stock": 0,
+      "minStock": 10,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:21:00.000Z"
+    },
+    {
+      "id": "toy_seed_03",
+      "code": "MNN-003",
+      "name": "Balok Kayu Warna 50 pcs",
+      "category": "Konstruksi",
+      "unit": "set",
+      "buyPrice": 45000,
+      "stock": 19,
+      "minStock": 8,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:22:00.000Z"
+    },
+    {
+      "id": "toy_seed_04",
+      "code": "MNN-004",
+      "name": "Sempoa Kayu 10 Baris",
+      "category": "Berhitung",
+      "unit": "pcs",
+      "buyPrice": 30000,
+      "stock": 15,
+      "minStock": 5,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:23:00.000Z"
+    },
+    {
+      "id": "toy_seed_05",
+      "code": "MNN-005",
+      "name": "Flashcard Angka 1-100",
+      "category": "Berhitung",
+      "unit": "pack",
+      "buyPrice": 18000,
+      "stock": 21,
+      "minStock": 10,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:24:00.000Z"
+    },
+    {
+      "id": "toy_seed_06",
+      "code": "MNN-006",
+      "name": "Papan Pasak Geometri",
+      "category": "Motorik Halus",
+      "unit": "pcs",
+      "buyPrice": 35000,
+      "stock": 6,
+      "minStock": 8,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:25:00.000Z"
+    },
+    {
+      "id": "toy_seed_07",
+      "code": "MNN-007",
+      "name": "Lego Edukatif Dasar",
+      "category": "Konstruksi",
+      "unit": "box",
+      "buyPrice": 55000,
+      "stock": 12,
+      "minStock": 5,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:26:00.000Z"
+    },
+    {
+      "id": "toy_seed_08",
+      "code": "MNN-008",
+      "name": "Plastisin Edukatif 12 Warna",
+      "category": "Seni & Kreativitas",
+      "unit": "set",
+      "buyPrice": 20000,
+      "stock": 30,
+      "minStock": 10,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:27:00.000Z"
+    },
+    {
+      "id": "toy_seed_09",
+      "code": "MNN-009",
+      "name": "Jam Kayu Belajar Waktu",
+      "category": "Kognitif",
+      "unit": "pcs",
+      "buyPrice": 28000,
+      "stock": 4,
+      "minStock": 6,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:28:00.000Z"
+    },
+    {
+      "id": "toy_seed_10",
+      "code": "MNN-010",
+      "name": "Papan Tulis Magnetik Mini",
+      "category": "Literasi & Bahasa",
+      "unit": "pcs",
+      "buyPrice": 40000,
+      "stock": 10,
+      "minStock": 5,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:29:00.000Z"
+    },
+    {
+      "id": "toy_seed_11",
+      "code": "MNN-011",
+      "name": "Menara Donat Pelangi",
+      "category": "Motorik Halus",
+      "unit": "pcs",
+      "buyPrice": 22000,
+      "stock": 20,
+      "minStock": 8,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:30:00.000Z"
+    },
+    {
+      "id": "toy_seed_12",
+      "code": "MNN-012",
+      "name": "Kartu Mengenal Hewan",
+      "category": "Sains & Alam",
+      "unit": "pack",
+      "buyPrice": 16000,
+      "stock": 9,
+      "minStock": 10,
+      "status": "Aktif",
+      "createdAt": "2026-11-29T08:31:00.000Z"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg_seed_01",
+      "code": "PKT-001",
+      "name": "Paket Kreatif PAUD Ceria",
+      "level": "PAUD",
+      "sellPrice": 85000,
+      "stock": 0,
+      "components": [
+        { "toyId": "toy_seed_11", "qty": 1 },
+        { "toyId": "toy_seed_08", "qty": 2 }
+      ],
+      "status": "Aktif",
+      "createdAt": "2026-11-29T09:00:00.000Z"
+    },
+    {
+      "id": "pkg_seed_02",
+      "code": "PKT-002",
+      "name": "Paket Literasi & Logika TK",
+      "level": "TK",
+      "sellPrice": 115000,
+      "stock": 2,
+      "components": [
+        { "toyId": "toy_seed_03", "qty": 1 },
+        { "toyId": "toy_seed_10", "qty": 1 },
+        { "toyId": "toy_seed_05", "qty": 1 }
+      ],
+      "status": "Aktif",
+      "createdAt": "2026-11-29T09:05:00.000Z"
+    },
+    {
+      "id": "pkg_seed_03",
+      "code": "PKT-003",
+      "name": "Paket Berhitung & Sains SD",
+      "level": "SD",
+      "sellPrice": 135000,
+      "stock": 0,
+      "components": [
+        { "toyId": "toy_seed_07", "qty": 1 },
+        { "toyId": "toy_seed_04", "qty": 1 },
+        { "toyId": "toy_seed_12", "qty": 1 }
+      ],
+      "status": "Aktif",
+      "createdAt": "2026-11-29T09:10:00.000Z"
+    },
+    {
+      "id": "pkg_demo_04",
+      "code": "PKT-004",
+      "name": "Paket Cerdas Literasi TK",
+      "level": "TK",
+      "sellPrice": 75000,
+      "stock": 2,
+      "components": [
+        { "toyId": "toy_seed_01", "qty": 1 },
+        { "toyId": "toy_seed_02", "qty": 2 }
+      ],
+      "status": "Aktif",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    }
+  ],
+  "purchaseOrders": [
+    {
+      "id": "po_demo_01",
+      "poNumber": "PO-20261201-001",
+      "date": "2026-12-01",
+      "supplierId": "sup_seed_01",
+      "status": "Diterima Sebagian",
+      "items": [
+        {
+          "toyId": "toy_seed_01",
+          "qtyOrdered": 20,
+          "qtyReceived": 12,
+          "unitPrice": 25000
+        },
+        {
+          "toyId": "toy_seed_02",
+          "qtyOrdered": 15,
+          "qtyReceived": 10,
+          "unitPrice": 15000
+        }
+      ],
+      "receipts": [
+        {
+          "receiptId": "rcp_demo_01",
+          "date": "2026-12-01",
+          "items": [
+            { "toyId": "toy_seed_01", "qty": 12 },
+            { "toyId": "toy_seed_02", "qty": 10 }
+          ]
+        }
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "po_demo_02",
+      "poNumber": "PO-20261130-001",
+      "date": "2026-11-30",
+      "supplierId": "sup_seed_02",
+      "status": "Selesai",
+      "items": [
+        {
+          "toyId": "toy_seed_03",
+          "qtyOrdered": 5,
+          "qtyReceived": 5,
+          "unitPrice": 45000
+        }
+      ],
+      "receipts": [
+        {
+          "receiptId": "rcp_demo_02",
+          "date": "2026-11-30",
+          "items": [
+            { "toyId": "toy_seed_03", "qty": 5 }
+          ]
+        }
+      ],
+      "createdAt": "2026-11-30T10:00:00.000Z"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "asm_demo_02",
+      "assemblyNumber": "ASM-20261202-001",
+      "date": "2026-12-02",
+      "packageId": "pkg_demo_04",
+      "qtyAssembled": 5,
+      "componentsUsed": [
+        { "toyId": "toy_seed_01", "qtyPerPackage": 1, "totalQtyUsed": 5 },
+        { "toyId": "toy_seed_02", "qtyPerPackage": 2, "totalQtyUsed": 10 }
+      ],
+      "status": "Selesai",
+      "createdAt": "2026-12-02T09:30:00.000Z"
+    },
+    {
+      "id": "asm_demo_01",
+      "assemblyNumber": "ASM-20261201-001",
+      "date": "2026-12-01",
+      "packageId": "pkg_seed_02",
+      "qtyAssembled": 4,
+      "componentsUsed": [
+        { "toyId": "toy_seed_03", "qtyPerPackage": 1, "totalQtyUsed": 4 },
+        { "toyId": "toy_seed_10", "qtyPerPackage": 1, "totalQtyUsed": 4 },
+        { "toyId": "toy_seed_05", "qtyPerPackage": 1, "totalQtyUsed": 4 }
+      ],
+      "status": "Selesai",
+      "createdAt": "2026-12-01T13:00:00.000Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "sls_demo_02",
+      "invoiceNumber": "INV-20261203-001",
+      "date": "2026-12-03",
+      "customerName": "TK Negeri Pembina 01",
+      "items": [
+        {
+          "packageId": "pkg_demo_04",
+          "qty": 3,
+          "unitPrice": 75000,
+          "subtotal": 225000
+        }
+      ],
+      "totalAmount": 225000,
+      "status": "Selesai",
+      "createdAt": "2026-12-03T10:15:00.000Z"
+    },
+    {
+      "id": "sls_demo_01",
+      "invoiceNumber": "INV-20261202-001",
+      "date": "2026-12-02",
+      "customerName": "TK Islam Harapan Bangsa",
+      "items": [
+        {
+          "packageId": "pkg_seed_02",
+          "qty": 2,
+          "unitPrice": 115000,
+          "subtotal": 230000
+        }
+      ],
+      "totalAmount": 230000,
+      "status": "Selesai",
+      "createdAt": "2026-12-02T14:20:00.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log_demo_07",
+      "timestamp": "2026-12-03T10:15:00.000Z",
+      "action": "PENJUALAN",
+      "module": "Penjualan Paket",
+      "description": "Mencatat penjualan INV-20261203-001 kepada TK Negeri Pembina 01: 3 Paket Cerdas Literasi TK (Total: Rp225.000)."
+    },
+    {
+      "id": "log_demo_06",
+      "timestamp": "2026-12-02T14:20:00.000Z",
+      "action": "PENJUALAN",
+      "module": "Penjualan Paket",
+      "description": "Mencatat penjualan INV-20261202-001 kepada TK Islam Harapan Bangsa: 2 Paket Literasi & Logika TK (Total: Rp230.000)."
+    },
+    {
+      "id": "log_demo_05",
+      "timestamp": "2026-12-02T09:30:00.000Z",
+      "action": "PERAKITAN",
+      "module": "Perakitan Paket",
+      "description": "Merakit 5 paket PKT-004 - Paket Cerdas Literasi TK (ASM-20261202-001). Komponen terpakai: 5 Puzzle Edukatif, 10 Kartu Huruf."
+    },
+    {
+      "id": "log_demo_04",
+      "timestamp": "2026-12-01T13:00:00.000Z",
+      "action": "PERAKITAN",
+      "module": "Perakitan Paket",
+      "description": "Merakit 4 paket PKT-002 - Paket Literasi & Logika TK (ASM-20261201-001). Komponen terpakai: 4 Balok Kayu Warna 50 pcs, 4 Papan Tulis Magnetik Mini, 4 Flashcard Angka 1-100."
+    },
+    {
+      "id": "log_demo_03",
+      "timestamp": "2026-12-01T09:30:00.000Z",
+      "action": "TERIMA_BARANG",
+      "module": "Purchase Order",
+      "description": "Menerima barang PO PO-20261201-001: 12 Puzzle Edukatif, 10 Kartu Huruf. Status PO menjadi \"Diterima Sebagian\"."
+    },
+    {
+      "id": "log_demo_02",
+      "timestamp": "2026-11-30T10:30:00.000Z",
+      "action": "TERIMA_BARANG",
+      "module": "Purchase Order",
+      "description": "Menerima barang PO PO-20261130-001: 5 Balok Kayu Warna 50 pcs. Status PO menjadi \"Selesai\"."
+    },
+    {
+      "id": "log_demo_01",
+      "timestamp": "2026-11-29T09:15:00.000Z",
+      "action": "SEED_DATA",
+      "module": "Master Data",
+      "description": "Mengisi data awal LokaMain Indonesia (4 Pemasok, 12 Mainan, 4 Paket Sekolah)."
+    }
+  ]
+}
