@@ -100,3 +100,9 @@ Anda memiliki dua cara untuk mengisi data awal:
 * Seluruh proses berjalan 100% di sisi klien (*client-side*) menggunakan `localStorage` dan `sessionStorage` tanpa backend atau database server.
 * Data tersimpan spesifik pada browser dan origin tempat aplikasi dijalankan; gunakan fitur **Backup & Restore JSON** untuk memindahkan data antar-browser.
 * Autentikasi bersifat simulasi *single-user* (`admin`/`admin`) untuk keperluan prototipe tugas kuliah, dengan seluruh data bersifat fiktif.
+
+---
+
+## Percakapan AI diluar Antigravity
+
+https://share.gemini.google/ArPIuWYaarQ0
