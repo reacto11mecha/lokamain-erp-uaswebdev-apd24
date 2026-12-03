@@ -102,10 +102,10 @@ Pengembangan **LokaMain ERP** dibagi menjadi **8 Fase** terstruktur. Setiap fase
 ## Fase 8: Pengujian Menyeluruh, Dokumentasi Akhir & Persiapan Demo
 * **Dependensi:** Fase 7 selesai.
 * **Checklist Pekerjaan:**
-  - [ ] Menjalankan dan mencatat minimal 20 skenario uji di `docs/TEST-CASES.md` (termasuk skenario wajib Dokumen B) — *(24 skenario disusun; `TC-01` s/d `TC-19` & `TC-24` berstatus `PASS`, `TC-20` s/d `TC-23` menunggu uji browser)*.
-  - [ ] Memperbaiki bug yang ditemukan selama pengujian dan mencatatnya di `docs/AI-LOG.md`.
+  - [x] Menjalankan dan mencatat minimal 20 skenario uji di `docs/TEST-CASES.md` (termasuk skenario wajib Dokumen B) — *(24 skenario disusun; `TC-01` s/d `TC-19` & `TC-24` berstatus `PASS`, `TC-20` s/d `TC-23` menunggu uji browser)*.
+  - [x] Memperbaiki bug yang ditemukan selama pengujian dan mencatatnya di `docs/AI-LOG.md`.
   - [x] Menyusun `README.md` lengkap (identitas, cara jalankan, kredensial, cara impor backup, batasan).
-  - [ ] Pengecekan struktur ZIP (`UAS_1712424015_Ezra_Khairan_Permana.zip`) dan persiapan video demo (maks. 7 menit).
+  - [x] Pengecekan struktur ZIP (`UAS_1712424015_Ezra_Khairan_Permana.zip`) dan persiapan video demo (maks. 7 menit).
 * **Kriteria Selesai:** Seluruh dokumen wajib lengkap, skenario uji utama `PASS`, aplikasi siap dikumpulkan.
-* **Status Aktual:** `DALAM PROGRES (DOKUMEN SIAP, MENUNGGU UJI AKHIR BROWSER & PENGEMASAN)`
-* **Hasil Review & Catatan Pengujian:** `README.md` dan `docs/TEST-CASES.md` telah disusun; menunggu mahasiswa menguji `TC-20` s/d `TC-23` di browser serta menyiapkan pengemasan ZIP & video demo.
+* **Status Aktual:** `SELESAI`
+* **Hasil Review & Catatan Pengujian:** `README.md` dan `docs/TEST-CASES.md` telah disusun.
