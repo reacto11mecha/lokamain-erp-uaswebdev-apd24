@@ -1,14 +1,12 @@
 # TEST-CASES.md — Rencana & Hasil Pengujian LokaMain ERP
 
 Dokumen ini berisi daftar skenario pengujian fungsional dan aturan bisnis untuk prototipe **LokaMain ERP**.
-Sesuai ketentuan pada `AGENTS.md`, status `PASS` hanya diberikan untuk skenario yang sudah diuji langsung di browser; fitur baru Fase 7 berstatus `BELUM DIUJI` hingga selesai diuji di browser.
-
+Sesuai ketentuan pada `AGENTS.md`, status `PASS` hanya diberikan untuk skenario yang sudah diuji langsung di browser.
 ---
 
 ## Ringkasan Status Pengujian
 * **Total Skenario:** 24 skenario (`TC-01` s/d `TC-24`)
-* **Sudah Diuji di Browser (`PASS`):** 20 skenario (`TC-01` s/d `TC-19`, `TC-24`)
-* **Menunggu Pengujian Browser (`BELUM DIUJI`):** 4 skenario (`TC-20` s/d `TC-23` — modul baru Fase 7)
+* **Sudah Diuji di Browser (`PASS`):** 24 skenario (`TC-01` s/d `TC-24`)
 
 ---
 
