@@ -103,6 +103,10 @@ Anda memiliki dua cara untuk mengisi data awal:
 
 ---
 
+## Video Demonstrasi
+
+https://youtu.be/W8UemtO21Oc
+
 ## Percakapan AI diluar Antigravity
 
 https://share.gemini.google/ArPIuWYaarQ0
